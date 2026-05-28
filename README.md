@@ -1,4 +1,4 @@
-# PBMC Multiome Regulatory Network
+# MultiDynamic-TF: Inferring Causal Transcription Factor Dynamics from Single-Cell Multiome Sequencing.
 
 I re-ran this project on a real single-cell multiome experiment so I could tell a believable story about linking transcription factor (TF) activity to gene expression. Instead of synthetic matrices, everything now comes from the 10x Genomics PBMC Granulocyte-Sorted 3k multiome dataset (release v1.0, 2020). The helper script `prepare_pbmc_multiome.py` streams the Cell Ranger H5 file, subsets 400 cells, 250 RNA features, and 300 ATAC peaks, and emits tidy CSVs that plug straight into the pipeline.
 
