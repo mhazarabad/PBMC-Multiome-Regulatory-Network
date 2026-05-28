@@ -100,6 +100,3 @@ Outputs of interest land in `results/`:
 - **Cell-type stratification:** The dataset contains multiple immune lineages; splitting the analysis by Leiden/Seurat clusters would tease apart lineage-specific regulators (e.g., STAT1 in dendritic cells vs. AP-1 in granulocytes).
 
 Overall, this project now reads like a real student deep-dive into a published multiome dataset instead of a toy example, with figures and numbers that line up with what 10x Genomics reported for their PBMC demonstration.
-# Gene Regulatory Network Inference from Multiome Data
-
-Integration and analysis of single-cell RNA-seq and ATAC-seq data to infer gene regulatory networks. This project demonstrates skills in multimodal data integration, transcription factor analysis, and network biology.
