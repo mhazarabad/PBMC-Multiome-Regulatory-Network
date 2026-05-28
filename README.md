@@ -99,4 +99,4 @@ Outputs of interest land in `results/`:
 - **Distal links:** Extending the peak window beyond 100 kb or adding Cicero-style co-accessibility would likely raise the ML R² scores.
 - **Cell-type stratification:** The dataset contains multiple immune lineages; splitting the analysis by Leiden/Seurat clusters would tease apart lineage-specific regulators (e.g., STAT1 in dendritic cells vs. AP-1 in granulocytes).
 
-Overall, this project now reads like a real student deep-dive into a published multiome dataset instead of a toy example, with figures and numbers that line up with what 10x Genomics reported for their PBMC demonstration.
+Overall, this project now reads multiome dataset, with figures and numbers that line up with what 10x Genomics reported for their PBMC demonstration.
